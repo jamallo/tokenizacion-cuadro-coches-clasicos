@@ -1,0 +1,19 @@
+{
+  "name": "Cuadro Coches Clásicos",
+  "description": "Cuadro original de coches clásicos tokenizado en 1000 participaciones.",
+  "image": "ipfs://CID_DE_LA_IMAGEN/cuadro.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tipo",
+      "value": "Arte"
+    },
+    {
+      "trait_type": "Participaciones",
+      "value": "1000"
+    },
+    {
+      "trait_type": "Valor total",
+      "value": "1000 EUR"
+    }
+  ]
+}
