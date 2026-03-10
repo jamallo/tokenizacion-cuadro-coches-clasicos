@@ -1,7 +1,13 @@
-# Sample Hardhat 3 Beta Project (minimal)
+# Tokenización de Cuadro de Coches Clásicos
 
-This project has a minimal setup of Hardhat 3 Beta, without any plugins.
+Proyecto de ejemplo de tokenización de un activo físico usando:
 
-## What's included?
+- NFT ERC721
+- Token ERC20 fraccionado
+- Hardhat
 
-The project includes native support for TypeScript, Hardhat scripts, tasks, and support for Solidity compilation and tests.
+## Arquitectura
+
+Cuadro físico -> NFT -> Vault -> 1000 tokens ERC20
+
+Cada token representa 1/1000 del cuadro (1€).
